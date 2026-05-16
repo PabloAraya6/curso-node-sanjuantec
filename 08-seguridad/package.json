@@ -23,5 +23,9 @@
     "nedb": "^1.8.0",
     "uuid": "^14.0.0",
     "validator": "^13.15.35"
+  },
+  "overrides": {
+    "nedb": "1.8.0",
+    "underscore": "1.13.8"
   }
 }
